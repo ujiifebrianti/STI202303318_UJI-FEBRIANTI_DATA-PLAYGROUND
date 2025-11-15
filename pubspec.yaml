@@ -1,0 +1,26 @@
+name: data_playground
+description: Demo latihan Flutter
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.4
+  sqflite: ^2.4.2
+  path: ^1.9.0
+  dio: ^5.4.3+1
+  retrofit: ^4.0.1
+  json_annotation: ^4.8.1
+  floor: ^1.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.10
+  retrofit_generator: ^7.0.8
+  json_serializable: ^6.7.1
+  floor_generator: ^1.4.2
